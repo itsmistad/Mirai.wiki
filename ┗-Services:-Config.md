@@ -1,5 +1,7 @@
 ## [ConfigService](https://github.com/itsmistad/Mirai/blob/develop/src/services/config/configService.js)
 
+A service for handling configuration keys and read-only values from the JSON file or the MongoDB instance.
+
 ***
 
 ### `load()`
@@ -25,3 +27,8 @@ Attempts to fetch the value of the given [ConfigKeys](https://github.com/itsmist
 ```
 const loggingLevel = await this.root.config.get(configKeys.logging.level); // Returns an integer for "Logging.Level"
 ```
+
+***
+
+## [ConfigKeys](https://github.com/itsmistad/Mirai/blob/develop/src/services/config/configKeys.js)
+
