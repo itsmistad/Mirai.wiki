@@ -23,6 +23,7 @@ A service for handling configuration keys and read-only values from the JSON fil
 >```js
 >const configKeys = require('./services/config/configKeys');
 >const loggingLevel = await this.root.config.get(configKeys.logging.level); // Returns an integer for "Logging.Level"
+>this.root.log.info(`Current logging level: ${loggingLevel}`);
 >```
 
 ***
