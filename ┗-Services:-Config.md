@@ -36,7 +36,9 @@ A list of [ConfigKey](https://github.com/itsmistad/Mirai/blob/342487e06958084ae4
 
 **Example**
 
-Below is an example of how you would add a "Cards.MaxAssignees" ConfigKey entry (next to a pre-existing entry). You can read more about the naming convention [here](https://github.com/itsmistad/Mirai/blob/342487e06958084ae48f8add93fcfa92f5a99550/src/services/config/configKeys.js#L4). _Please ensure to write a migration script for any ConfigKey entries you add!_
+Below is an example of how you would add a "Cards.MaxAssignees" ConfigKey entry (next to a pre-existing entry). You can read more about the naming convention [here](https://github.com/itsmistad/Mirai/blob/342487e06958084ae48f8add93fcfa92f5a99550/src/services/config/configKeys.js#L4). 
+
+_Please ensure to write a [migration script](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Services:-Migrator) for any ConfigKey entries you add!_
 
 ```js
 const configKeys = Object.freeze({
