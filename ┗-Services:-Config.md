@@ -4,7 +4,8 @@ A service for handling configuration keys and read-only values from the JSON fil
 
 ### `load()`
 
->**Description**
+**Description**
+
 >Loads the JSON key-values from _all_ of `/config/config.json` and _part_ of `/package.json`.
 
 **Example**
