@@ -16,7 +16,7 @@ A service for handling configuration keys and read-only values from the JSON fil
 
 **Description**
 
->Attempts to fetch the value of the given [ConfigKeys](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Services%3A-Config/) entry using the [MongoDbPersister](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Services:-MongoDb).
+>Attempts to fetch the value of the given [ConfigKeys](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Services%3A-Config#configkeys) entry using the [MongoDbPersister](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Services:-MongoDb).
 
 **Example**
 
