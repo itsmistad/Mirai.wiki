@@ -1,1 +1,1 @@
-[Take me back!](https://github.com/itsmistad/Mirai/wiki/Table-of-Contents)
+[Table of Contents](https://github.com/itsmistad/Mirai/wiki/Table-of-Contents)
