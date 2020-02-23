@@ -38,7 +38,7 @@ A list of [ConfigKey](https://github.com/itsmistad/Mirai/blob/342487e06958084ae4
 
 Below is an example of how you would add a "Cards.MaxAssignees" ConfigKey entry (next to a pre-existing entry). You can read more about the naming convention [here](https://github.com/itsmistad/Mirai/blob/342487e06958084ae48f8add93fcfa92f5a99550/src/services/config/configKeys.js#L4).
 
-```
+```js
 const configKeys = Object.freeze({
   logging: {
     level: new ConfigKey('Logging.Level', 2)
