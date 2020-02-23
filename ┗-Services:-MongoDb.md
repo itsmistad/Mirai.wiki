@@ -14,12 +14,12 @@ A persister service for handling all MongoDB-related transactions.
 
 >```js
 >this.connect().then(db => {
->  db.mirai.collection('users').insertOne({
->    name: 'John Doe'
->  }).then(res => {
->    db.done(); // This callback is very crucial. Without it, the connection stays live.
->    this.log.info(`Successfully inserted! ID: ${res.insertedId}`);
->  }).catch(() => this.root.log.error('Failed to insert item.');
+>   db.mirai.collection('users').insertOne({
+>     name: 'John Doe'
+>   }).then(res => {
+>     db.done(); // This callback is very crucial. Without it, the connection stays live.
+>     this.log.info(`Successfully inserted! ID: ${res.insertedId}`);
+>   }).catch(() => this.root.log.error('Failed to insert item.');
 >});
 >```
 
@@ -36,9 +36,9 @@ A persister service for handling all MongoDB-related transactions.
 >```js
 >const id = '5e337f4cc104af2140ffed61';
 >this.root.mongo.get('users', id).then(res => {
->  this.root.log.debug(`Searched for "${id}" and got "${JSON.stringify(res)"`));
+>   this.root.log.debug(`Searched for "${id}" and got "${JSON.stringify(res)"`));
 >}).catch(err => {
->  this.root.log.error(err);
+>   this.root.log.error(err);
 >});
 >```
 
@@ -54,12 +54,12 @@ A persister service for handling all MongoDB-related transactions.
 
 >```js
 >const obj = {
->  name: 'John Doe'
+>   name: 'John Doe'
 >};
 >this.root.mongo.save('users', obj).then(res => {
->  this.root.log.debug(`Inserted "${JSON.stringify(obj)}" and got "${JSON.stringify(res)"`));
+>   this.root.log.debug(`Inserted "${JSON.stringify(obj)}" and got "${JSON.stringify(res)"`));
 >}).catch(err => {
->  this.root.log.error(err);
+>   this.root.log.error(err);
 >});
 >```
 
@@ -76,12 +76,12 @@ A persister service for handling all MongoDB-related transactions.
 >```js
 >const id = '5e337f4cc104af2140ffed61';
 >const obj = {
->  name: 'John Doe 2.0'
+>   name: 'John Doe 2.0'
 >};
 >this.root.mongo.replace('users', id, obj, false).then(res => {
->  this.root.log.debug(`Replaced the data for ID "${id}" and got "${JSON.stringify(res)"`));
+>   this.root.log.debug(`Replaced the data for ID "${id}" and got "${JSON.stringify(res)"`));
 >}).catch(err => {
->  this.root.log.error(err);
+>   this.root.log.error(err);
 >});
 >```
 
@@ -97,12 +97,12 @@ A persister service for handling all MongoDB-related transactions.
 
 >```js
 >const obj = {
->  name: 'John Doe'
+>   name: 'John Doe'
 >};
 >this.root.mongo.find('users', obj).then(res => {
->  this.root.log.debug(`Searched for "${JSON.stringify(obj)}" and got "${JSON.stringify(res)"`));
+>   this.root.log.debug(`Searched for "${JSON.stringify(obj)}" and got "${JSON.stringify(res)"`));
 >}).catch(err => {
->  this.root.log.error(err);
+>   this.root.log.error(err);
 >});
 >```
 
@@ -118,12 +118,12 @@ A persister service for handling all MongoDB-related transactions.
 
 >```js
 >const obj = {
->  name: 'John Doe'
+>   name: 'John Doe'
 >};
 >this.root.mongo.findMany('users', obj).then(res => {
->  this.root.log.debug(`Searched for "${JSON.stringify(obj)}" and got "${JSON.stringify(res)"`));
+>   this.root.log.debug(`Searched for "${JSON.stringify(obj)}" and got "${JSON.stringify(res)"`));
 >}).catch(err => {
->  this.root.log.error(err);
+>   this.root.log.error(err);
 >});
 >```
 
@@ -139,12 +139,12 @@ A persister service for handling all MongoDB-related transactions.
 
 >```js
 >const obj = {
->  name: 'John Doe'
+>   name: 'John Doe'
 >};
 >this.root.mongo.delete('users', obj).then(res => {
->  this.root.log.debug(`Searched for "${JSON.stringify(obj)}" and got "${JSON.stringify(res)"`));
+>   this.root.log.debug(`Searched for "${JSON.stringify(obj)}" and got "${JSON.stringify(res)"`));
 >}).catch(err => {
->  this.root.log.error(err);
+>   this.root.log.error(err);
 >});
 >```
 
@@ -160,11 +160,11 @@ A persister service for handling all MongoDB-related transactions.
 
 >```js
 >const obj = {
->  name: 'John Doe'
+>   name: 'John Doe'
 >};
 >this.root.mongo.deleteMany('users', obj).then(res => {
->  this.root.log.debug(`Searched for "${JSON.stringify(obj)}" and got "${JSON.stringify(res)"`));
+>   this.root.log.debug(`Searched for "${JSON.stringify(obj)}" and got "${JSON.stringify(res)"`));
 >}).catch(err => {
->  this.root.log.error(err);
+>   this.root.log.error(err);
 >});
 >```
