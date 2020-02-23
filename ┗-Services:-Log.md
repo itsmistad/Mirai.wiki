@@ -1,6 +1,6 @@
 ## [LogService](https://github.com/itsmistad/Mirai/blob/develop/src/services/logService.js)
 
-A service for logging a variety of messages by type to the console and database.
+A service for logging a variety of messages by type to the console.
 
 ### `log(tag, message, colorTag = '')`
 
