@@ -16,7 +16,7 @@ A service for logging a variety of messages by type to the console and database.
 >
 >```js
 >const log = this.root.log;
->log.log('TEST', 'This is a test message', log.colors.cyan);
+>log.log('TEST', 'This is a test message.', log.colors.cyan);
 >```
 
 >**Message**
@@ -27,34 +27,35 @@ A service for logging a variety of messages by type to the console and database.
 
 **Description**
 
->
+>Logs the given `message` in bright red with an "ERROR" tag.
 
 **Example**
 
 >```js
->
+>this.root.log.error('It's dangerous to go alone! Take this.');
 >```
 
 ### `info(message)`
 
 **Description**
 
->
+>Logs the given `message` in bright white with an "INFO" tag.
 
 **Example**
 
 >```js
->
+>this.root.log.info('You must construct additional pylons.');
 >```
 
 ### `debug(message)`
 
 **Description**
 
->
+>Logs the given `message` in bright yellow with a "DEBUG" tag.
 
 **Example**
 
 >```js
->
+>this.root.log.debug('Why are "bake cookies" and "cook bacon" backwords?');
+>this.root.log.debug('Serveral people are typing...');
 >```
