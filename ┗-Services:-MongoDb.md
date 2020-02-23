@@ -8,7 +8,7 @@ A persister service for handling all MongoDB-related transactions.
 
 >Attempts to connect to the MongoDB instance (local or remote) using the information and credentials provided in the `/config/config.json` file.
 
->Returns a Promise. Resolution contains an object with a `done()` callback and a `mirai` database connection.
+>Returns a Promise. Resolution contains an object with a `done()` callback and a `mirai` database connection. Rejection contains the error message and exception.
 
 **Example**
 
