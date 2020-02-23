@@ -10,7 +10,7 @@ Loads the json key-values from _all_ of `/config/config.json` and _part_ of `/pa
 
 **Example**
 
-https://github.com/itsmistad/Mirai/blob/342487e06958084ae48f8add93fcfa92f5a99550/src/services/rootService.js#L18
+(See Implementation)[https://github.com/itsmistad/Mirai/blob/342487e06958084ae48f8add93fcfa92f5a99550/src/services/rootService.js#L18]
 
 ***
 
