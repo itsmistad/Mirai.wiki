@@ -8,7 +8,7 @@ A service for handling configuration keys and read-only values from the JSON fil
 
 **Description**
 
-Loads the json key-values from _all_ of `/config/config.json` and _part_ of `/package.json`.
+Loads the JSON key-values from _all_ of `/config/config.json` and _part_ of `/package.json`.
 
 **Example**
 
@@ -30,5 +30,6 @@ const loggingLevel = await this.root.config.get(configKeys.logging.level); // Re
 
 ***
 
-## [ConfigKeys](https://github.com/itsmistad/Mirai/blob/develop/src/services/config/configKeys.js)
+## [ConfigKey](https://github.com/itsmistad/Mirai/blob/develop/src/services/config/configKeys.js)
 
+A list of [ConfigKey(https://github.com/itsmistad/Mirai/blob/342487e06958084ae48f8add93fcfa92f5a99550/src/services/config/configKeys.js#L20) entries for config key values stored in the MongoDB instance.
