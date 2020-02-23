@@ -1,6 +1,6 @@
 ## [S3Service](https://github.com/itsmistad/Mirai/blob/develop/src/services/persisters/s3Service.js)
 
-A service for handling configuration keys and read-only values from the JSON file and MongoDB instance.
+A persister service for handling storage transactions with the application's S3 bucket.
 
 ### `get(key, contentEncoding = 'utf-8')`
 
