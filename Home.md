@@ -1,5 +1,4 @@
-Welcome to the Mirai development wiki!
-###
+Welcome to the **Mirai Development Wiki**!
 
 Mirai is an online, open-source, and intuitive web application for daily organizing.
 
@@ -9,4 +8,5 @@ This wiki was written with a learning curve in mind in order to better cater to 
 
 ***
 
+Click below to continue.
 ## [Get Started](https://github.com/itsmistad/Mirai/wiki/Get-Started)
