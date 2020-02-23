@@ -19,9 +19,7 @@ A service for logging a variety of messages by type to the console and database.
 >```
 
 >**Message**
->```
 >![test message console output](https://i.imgur.com/EP2I00m.png)
->```
 
 ### `error(message)`
 
