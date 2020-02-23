@@ -2,7 +2,7 @@ Below you will find a list of questions you may ask yourself while developing wi
 
 On the right, you'll find a sidebar of the pages within this wiki. Feel free to navigate using these hyperlinks as well.
 
-If your question is `not answered` here, please feel free to contact any of the collaborators.
+If your question is _not answered_ here, please feel free to contact any of the collaborators.
 
 If you have a **bug-related issue**, please create a new issue in the [issue tracker].(https://github.com/itsmistad/Mirai/issues).
 
