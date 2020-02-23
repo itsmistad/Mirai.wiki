@@ -2,8 +2,6 @@
 
 A service for handling configuration keys and read-only values from the JSON file and MongoDB instance.
 
-***
-
 ### `load()`
 
 **Description**
@@ -13,8 +11,6 @@ Loads the JSON key-values from _all_ of `/config/config.json` and _part_ of `/pa
 **Example**
 
 [See Implementation](https://github.com/itsmistad/Mirai/blob/342487e06958084ae48f8add93fcfa92f5a99550/src/services/rootService.js#L18)
-
-***
 
 ### `async get(entry)`
 
