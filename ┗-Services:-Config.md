@@ -24,7 +24,7 @@ Attempts to fetch the value of the given [ConfigKeys](https://github.com/itsmist
 
 **Example**
 
-```
+```js
 const loggingLevel = await this.root.config.get(configKeys.logging.level); // Returns an integer for "Logging.Level"
 ```
 
