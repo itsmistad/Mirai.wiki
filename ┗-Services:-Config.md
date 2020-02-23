@@ -1,6 +1,6 @@
 ## [ConfigService](https://github.com/itsmistad/Mirai/blob/develop/src/services/config/configService.js)
 
-A service for handling configuration keys and read-only values from the JSON file or the MongoDB instance.
+A service for handling configuration keys and read-only values from the JSON file and MongoDB instance.
 
 ***
 
