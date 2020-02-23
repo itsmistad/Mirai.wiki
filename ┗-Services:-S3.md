@@ -12,7 +12,7 @@ A persister service for handling storage transactions with the application's S3 
 
 >```js
 >const key = 'fileName';
->this.root.s3.get(key).then(data =>
+>this.root.s3.get(key).then(data => {
 >   this.root.log.info(`"${key}" contains the following content: ${data}`);
 >});
 >```
@@ -28,7 +28,7 @@ A persister service for handling storage transactions with the application's S3 
 >```js
 >const key = 'fileName';
 >const body = 'content';
->this.root.s3.save(key, body).then(data =>
+>this.root.s3.save(key, body).then(data => {
 >   this.root.log.info(`Saved "${key}" with "${body}". Returned "${data}"`);
 >});
 >```
