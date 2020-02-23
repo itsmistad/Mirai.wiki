@@ -13,12 +13,14 @@ A service for logging a variety of messages by type to the console and database.
 >The following code will produce the following message.
 
 >**Code**
+>
 >```js
 >const log = this.root.log;
 >log.log('TEST', 'This is a test message', log.colors.cyan);
 >```
 
 >**Message**
+>
 >![test message console output](https://i.imgur.com/EP2I00m.png)
 
 ### `error(message)`
