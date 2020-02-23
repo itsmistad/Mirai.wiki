@@ -2,9 +2,11 @@ Before reading any further, please be sure you've read all of the [README](https
 
 ## Migrator
 
-###
+**Description**
 
-***
+The `migrator` is not like traditional services in the application. It is not accessed by any point in the codebase other than from migration scripts (which are also not accessed by any point in the codebase other than from the `migrator`). The `migrator` instance is accessible from each script's `up` and `down` functions. Within [this instance](https://github.com/itsmistad/Mirai/blob/develop/src/migrations/migrator.js) is the log instance and the abstractions of all the `mongoDbPersister` functions.
+
+### 
 
 ***
 
