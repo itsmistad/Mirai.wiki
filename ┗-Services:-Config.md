@@ -38,13 +38,13 @@ A list of [ConfigKey](https://github.com/itsmistad/Mirai/blob/342487e06958084ae4
 
 >_Please ensure to write a [migration script](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Services:-Migrator) for any ConfigKey entries you add!_
 
-```js
-const configKeys = Object.freeze({
-  logging: {
-    level: new ConfigKey('Logging.Level', 2)
-  },
-  cards: {
-    maxAssignees: new ConfigKey('Cards.MaxAssignees', 10)
-  }
-});
-```
+>```js
+>const configKeys = Object.freeze({
+>   logging: {
+>     level: new ConfigKey('Logging.Level', 2)
+>   },
+>   cards: {
+>     maxAssignees: new ConfigKey('Cards.MaxAssignees', 10)
+>   }
+>});
+>```
