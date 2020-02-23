@@ -9,4 +9,3 @@ This wiki was written with a learning curve in mind in order to better cater to 
 ***
 
 Click below to continue.
-## [Get Started](https://github.com/itsmistad/Mirai/wiki/Table-of-Contents)
