@@ -30,6 +30,21 @@ const loggingLevel = await this.root.config.get(configKeys.logging.level); // Re
 
 ***
 
-## [ConfigKey](https://github.com/itsmistad/Mirai/blob/develop/src/services/config/configKeys.js)
+## [ConfigKeys](https://github.com/itsmistad/Mirai/blob/develop/src/services/config/configKeys.js)
 
-A list of [ConfigKey(https://github.com/itsmistad/Mirai/blob/342487e06958084ae48f8add93fcfa92f5a99550/src/services/config/configKeys.js#L20) entries for config key values stored in the MongoDB instance.
+A list of [ConfigKey](https://github.com/itsmistad/Mirai/blob/342487e06958084ae48f8add93fcfa92f5a99550/src/services/config/configKeys.js#L20) entries for config key values stored in the MongoDB instance.
+
+**Example**
+
+Below is an example of how you would add a "Cards.MaxAssignees" ConfigKey entry (next to a pre-existing entry). You can read more about the naming convention [here](https://github.com/itsmistad/Mirai/blob/342487e06958084ae48f8add93fcfa92f5a99550/src/services/config/configKeys.js#L4).
+
+```
+const configKeys = Object.freeze({
+  logging: {
+    level: new ConfigKey('Logging.Level', 2)
+  },
+  cards: {
+    maxAssignees: new ConfigKey('Cards.MaxAssignees', 10)
+  }
+});
+```
