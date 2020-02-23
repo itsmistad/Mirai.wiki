@@ -4,27 +4,24 @@ A service for handling configuration keys and read-only values from the JSON fil
 
 ### `load()`
 
-**Description**
-
-Loads the JSON key-values from _all_ of `/config/config.json` and _part_ of `/package.json`.
+> **Description**
+> Loads the JSON key-values from _all_ of `/config/config.json` and _part_ of `/package.json`.
 
 **Example**
 
-[See Implementation](https://github.com/itsmistad/Mirai/blob/342487e06958084ae48f8add93fcfa92f5a99550/src/services/rootService.js#L18)
+> [See Implementation](https://github.com/itsmistad/Mirai/blob/342487e06958084ae48f8add93fcfa92f5a99550/src/services/rootService.js#L18)
 
 ### `async get(entry)`
 
 **Description**
 
-Attempts to fetch the value of the given [ConfigKeys](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Services%3A-Config/) entry using the [MongoDbPersister](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Services:-MongoDb).
+> Attempts to fetch the value of the given [ConfigKeys](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Services%3A-Config/) entry using the [MongoDbPersister](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Services:-MongoDb).
 
 **Example**
 
-```js
+> ```js
 const loggingLevel = await this.root.config.get(configKeys.logging.level); // Returns an integer for "Logging.Level"
 ```
-
-***
 
 ***
 
@@ -34,9 +31,9 @@ A list of [ConfigKey](https://github.com/itsmistad/Mirai/blob/342487e06958084ae4
 
 **Example**
 
-Below is an example of how you would add a "Cards.MaxAssignees" ConfigKey entry (next to a pre-existing entry). You can read more about the naming convention [here](https://github.com/itsmistad/Mirai/blob/342487e06958084ae48f8add93fcfa92f5a99550/src/services/config/configKeys.js#L4). 
+>Below is an example of how you would add a "Cards.MaxAssignees" ConfigKey entry (next to a pre-existing entry). You can read more about the naming convention [here](https://github.com/itsmistad/Mirai/blob/342487e06958084ae48f8add93fcfa92f5a99550/src/services/config/configKeys.js#L4). 
 
-_Please ensure to write a [migration script](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Services:-Migrator) for any ConfigKey entries you add!_
+>_Please ensure to write a [migration script](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Services:-Migrator) for any ConfigKey entries you add!_
 
 ```js
 const configKeys = Object.freeze({
