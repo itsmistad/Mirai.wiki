@@ -6,7 +6,7 @@ If your question is _not answered_ here, please feel free to contact any of the 
 
 If you have a **bug-related issue**, please create a new issue in the [issue tracker](https://github.com/itsmistad/Mirai/issues).
 
-#### 1. How do I access a service?
+#### 1. [How do I access a service?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#1-how-do-i-access-a-service)
 
 #### 2. How do I create a service?
 
