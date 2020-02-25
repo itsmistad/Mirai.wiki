@@ -7,5 +7,9 @@ If your question is _not answered_ here, please feel free to contact any of the 
 If you have a **bug-related issue**, please create a new issue in the [issue tracker](https://github.com/itsmistad/Mirai/issues).
 
 #### 1. How do I access a service?
-#### 2. How do I format my test case?
-#### 3. How do I create a service?
+
+#### 2. How do I create a service?
+
+#### 3. How do I format a unit test case?
+
+#### 3. How do I format an integration test case?
