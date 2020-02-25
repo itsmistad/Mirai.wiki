@@ -7,7 +7,7 @@ In this section, you'll find examples of concepts implemented in the application
 All service instances are stored in the RootService. Ensure you have a reference to the RootService passed into your class's constructor, then store a local reference to the service.
 
 Below is a full example of a class `FakeService` using RootService to log something through LogService.
-> **Example**
+> **Accessing a service**
 > ```js
 > let log;
 > class FakeService {
@@ -22,7 +22,7 @@ Below is a full example of a class `FakeService` using RootService to log someth
 > ```
 
 To access RootService within `src/app.js`, the example is slightly different:
-> **Example**
+> **Accessing a service (app.js)**
 > ```js
 > const RootService = require('./services/rootService');
 > const root = new RootService();
@@ -36,6 +36,21 @@ To access RootService within `src/app.js`, the example is slightly different:
 > ```
 
 ## 2. How do I create a service?
+
+For an example of a service, refer to the first example [above](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#1-how-do-i-access-a-service).
+
+Then, following the same example, add your service's instance to the RootService:
+
+> **Adding to RootService**
+> ```js
+> const FakeService = require('./fakeService');
+> class RootService {
+>   constructor() {
+>     this.fake = new FakeService(this);
+>   }
+> }
+> module.exports = RootService;
+> ```
 
 ## 3. How do I format a unit test case?
 
