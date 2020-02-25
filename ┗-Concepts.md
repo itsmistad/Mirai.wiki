@@ -4,6 +4,37 @@ In this section, you'll find examples of concepts implemented in the application
 
 ## 1. How do I access a service?
 
+All service instances are stored in the RootService. Ensure you have a reference to the RootService passed into your class's constructor, then store a local reference to the service.
+
+Below is a full example of a class `FakeService` using RootService to log something through LogService.
+> *Example*
+> ```js
+> let log;
+> class FakeService {
+>   constructor(root) { // 1. Reference to the RootService gets passed in.
+>     log = root.log; // 2. Local reference to the service gets stored.
+>   }
+>   logStuff() {
+>     log.info('Log all the things!'); // 3. LogService.info() gets invoked.
+>   }
+> }
+> module.exports = FakeService;
+> ```
+
+To access RootService within `src/app.js`, the example is slightly different:
+> *Example*
+> ```js
+const RootService = require('./services/rootService');
+const root = new RootService();
+const log = root.log;
+class App {
+  static async Start() {
+    log.info('WRONGGG LEvveerr...~');
+  }
+}
+App.Start(); // Pull the lever, Kronk!
+> ```
+
 ## 2. How do I create a service?
 
 ## 3. How do I format a unit test case?
