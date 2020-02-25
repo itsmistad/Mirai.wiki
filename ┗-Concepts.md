@@ -7,7 +7,7 @@ In this section, you'll find examples of concepts implemented in the application
 All service instances are stored in the RootService. Ensure you have a reference to the RootService passed into your class's constructor, then store a local reference to the service.
 
 Below is a full example of a class `FakeService` using RootService to log something through LogService.
-> *Example*
+> **Example**
 > ```js
 > let log;
 > class FakeService {
@@ -22,7 +22,7 @@ Below is a full example of a class `FakeService` using RootService to log someth
 > ```
 
 To access RootService within `src/app.js`, the example is slightly different:
-> *Example*
+> **Example**
 > ```js
 > const RootService = require('./services/rootService');
 > const root = new RootService();
