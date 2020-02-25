@@ -24,15 +24,15 @@ Below is a full example of a class `FakeService` using RootService to log someth
 To access RootService within `src/app.js`, the example is slightly different:
 > *Example*
 > ```js
-const RootService = require('./services/rootService');
-const root = new RootService();
-const log = root.log;
-class App {
-  static async Start() {
-    log.info('WRONGGG LEvveerr...~');
-  }
-}
-App.Start(); // Pull the lever, Kronk!
+> const RootService = require('./services/rootService');
+> const root = new RootService();
+> const log = root.log;
+> class App {
+>   static async Start() {
+>     log.info('WRONGGG LEvveerr...~');
+>   }
+> }
+> App.Start(); // Pull the lever, Kronk!
 > ```
 
 ## 2. How do I create a service?
