@@ -8,7 +8,7 @@ If you have a **bug-related issue**, please create a new issue in the [issue tra
 
 #### 1. [How do I access a service?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#1-how-do-i-access-a-service)
 
-#### 2. How do I create a service?
+#### 2. [How do I create a service?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#2-how-do-i-create-a-service)
 
 #### 3. How do I format a unit test case?
 
