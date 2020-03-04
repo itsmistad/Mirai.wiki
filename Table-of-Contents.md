@@ -6,10 +6,28 @@ If your question is _not answered_ here, please feel free to contact any of the 
 
 If you have a **bug-related issue**, please create a new issue in the [issue tracker](https://github.com/itsmistad/Mirai/issues).
 
-#### 1. [How do I access a service?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#1-how-do-i-access-a-service)
+#### 1. [How do I access a service from another service or controller?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#1-how-do-i-access-a-service)
 
 #### 2. [How do I create a service?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#2-how-do-i-create-a-service)
 
 #### 3. How do I format a unit test case?
 
-#### 3. How do I format an integration test case?
+#### 4. How do I format an integration test case?
+
+#### 5. How do I create a new page (view + controller + stylesheet + client-side JS)?
+
+#### 6. How do I modify the base layout of every page?
+
+#### 7. How do I customize the base theme of an element/container?
+
+#### 8. How do I manipulate an element/container using Mirai's shared classes?
+
+#### 9. How do I use partials?
+
+#### 10. How do I create/use shared stylesheet variables?
+
+#### 11. How do I use the shared device breakpoints?
+
+#### 12. How do I create a migration script?
+
+#### 13. How do I use Mirai's client-side JS functions?
