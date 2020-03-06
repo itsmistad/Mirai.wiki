@@ -54,4 +54,114 @@ Then, following the same example, add your service's instance to the RootService
 
 ## 3. How do I format a unit test case?
 
+Below is an example of a unit test case for a fake service that simply checks for a proper export:
+
+> ```js
+> 'use strict';
+>
+> const chai = require('chai');
+> const sinon = require('sinon');
+> const sinonChai = require('sinon-chai');
+> chai.should();
+> chai.use(sinonChai);
+> 
+> const FakeService = require('../../../services/fakeService');
+> const UnitTest = require('../unitTest');
+> 
+> describe('[UNIT] fakeService', function() {
+>   before(function() {
+>     UnitTest.Setup();
+>   });
+> 
+>   it('should export service', function() {
+>     FakeService.should.be.a('Function');
+>   });
+> 
+>   describe('#funcName()', function() {
+>     it('should do something', function() {
+>     });
+>   });
+> });
+> ```
+
+All unit tests integrate a `UnitTest` base class that abstracts (1) root setup, (2) json configuration, (3) database configuration, and (4) log toggling. Below are the different functions that exist in `UnitTest`.
+
+### `Setup()`
+
+**Description**
+
+> Creates the `RootService` instance and mocks the `ConfigService`. All other services need to be mocked within your test case.
+
+**Example**
+
+>```js
+> before(function() {
+>   UnitTest.Setup();
+> });
+>```
+
+### `SetJsonConfig(config)`
+
+**Description**
+
+> Overrides the values within the `ConfigService` using the specified `config` object. This will not override the entire `ConfigService` json configuration.
+
+**Example**
+
+>```js
+> before(function() {
+>   UnitTest.Setup();
+> });
+> it('#funcName()', function() {
+>   should('do something', function() {
+>     UnitTest.SetJsonConfig({
+>       log: {
+>         debug: false
+>       }
+>     });
+>   });
+> });
+>```
+
+### `SetDbConfig(config)`
+
+**Description**
+
+>Retrieves the content of the specified `key` from the "mirai-app" S3 bucket.
+
+**Example**
+
+>```js
+> before(function() {
+>   UnitTest.Setup();
+> });
+> it('#funcName()', function() {
+>   should('do something', function() {
+>     UnitTest.SetDbConfig({
+>       logging: {
+>         level: {
+>           key: 'Logging.Level'
+>           value: 2
+>         }
+>       }
+>     });
+>   });
+> });
+>```
+
+### `SetLoggingFlag(flag)`
+
+**Description**
+
+> Sets the flag handling whether logs should appear in the console while running tests.
+
+**Example**
+
+>```js
+> before(function() {
+>   UnitTest.Setup();
+>   UnitTest.SetLoggingFlag(true);
+> });
+>```
+
 ## 3. How do I format an integration test case?
