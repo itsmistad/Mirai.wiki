@@ -226,3 +226,15 @@ This section is split into the 4 parts stated above.
 >     <script type="text/javascript" src="/js/path/name.js"></script>
 > {{/yield-scripts}}
 > ```
+
+## 6. How do I format my scss/css?
+
+There are only two rules:
+1. Don't override existing style classes.
+2. Follow the naming convention for selectors, both ID and class:
+> ```css
+> #pagename__id-should-be-spaced-like-this {
+> }
+> .pagename__class-as-well {
+> }
+> ```
