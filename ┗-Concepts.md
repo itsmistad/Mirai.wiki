@@ -284,3 +284,99 @@ Next, here's a list of valid breakpoint mix-ins in `util.scss`:
 > 10. `for-desktop-up`
 > 11. `for-desktop-down`
 > 12. `for-ultrawide-only`
+
+## 11. How do I use Mirai's client-side JS functions?
+
+Because `theme.js` and `util.js` are imported at the layout level, all of Mirai's shared properties and functions are accessible to you in your view's JS script. Below, you will find an extensive list of these properties and functions.
+
+### `<>.scroll(callback)`
+
+**Description**
+
+> Registers an "on-scroll" hook for the jQuery element that replaces `<>`. This will trigger the callback when the user scrolls on the page.
+
+> Passes an event object to the callback with `position.top` and `position.bottom` as values.
+
+**Example**
+
+>```js
+>   $('body').scroll(function(event) {
+>     console.log(position.top);
+>   });
+>```
+
+### `<>.resize(callback)`
+
+**Description**
+
+> Registers an "on-resize" hook for the jQuery element that replaces `<>`. This will trigger the callback when the window resizes.
+
+> Passes an event object to the callback with `size.width` and `size.height` as values.
+
+**Example**
+
+>```js
+>   $('body').resize(function(event) {
+>     console.log(size.width);
+>   });
+>```
+
+### `redirect(url)`
+
+**Description**
+
+> Smoothly transitions from the current page to the specified `url`.
+
+**Example**
+
+>```js
+>   redirect('https://mirai.mistad.net/');
+>```
+
+### `toggleScrollBar($e)`
+
+**Description**
+
+> Toggles the scrollbar of the given jQuery element `$e`.
+
+**Example**
+
+>```js
+>   redirect('https://mirai.mistad.net/');
+>```
+
+### `selector`
+
+**Description**
+
+> An object containing all of the ID selectors for all elements in the application.
+
+### `layer`
+
+**Description**
+
+> An object containing all of the `z-index` layers throughout the application.
+
+### `color`
+
+**Description**
+
+> An object containing all of the colors defined in the `vars.scss`.
+
+### `font`
+
+**Description**
+
+> An object containing all of the fonts defined in the `vars.scss`.
+
+### `transition`
+
+**Description**
+
+> An object containing all of the transitions defined in the `vars.scss`.
+
+### `classes`
+
+**Description**
+
+> An object containing all of the classes defined in the `theme.scss`.
