@@ -84,7 +84,9 @@ Below is an example of a unit test case for a fake service that simply checks fo
 > });
 > ```
 
-All unit tests integrate a `UnitTest` base class that abstracts (1) root setup, (2) json configuration, (3) database configuration, and (4) log toggling. Below are the different functions that exist in `UnitTest`.
+## [UnitTest](https://github.com/itsmistad/Mirai/blob/develop/src/test/unit/unitTest.js)
+
+All unit tests integrate a `UnitTest` base class that abstracts (1) root setup, (2) JSON configuration, (3) database configuration, and (4) log toggling. Below are the different functions that exist in `UnitTest`.
 
 ### `Setup()`
 
@@ -97,6 +99,7 @@ All unit tests integrate a `UnitTest` base class that abstracts (1) root setup, 
 >```js
 > before(function() {
 >   UnitTest.Setup();
+>   const root = UnitTest.Root; // Grabs the RootService instance
 > });
 >```
 
@@ -104,7 +107,7 @@ All unit tests integrate a `UnitTest` base class that abstracts (1) root setup, 
 
 **Description**
 
-> Overrides the values within the `ConfigService` using the specified `config` object. This will not override the entire `ConfigService` json configuration.
+> Overrides the values within the `ConfigService` using the specified `config` object. This will not override the entire `ConfigService` JSON configuration.
 
 **Example**
 
@@ -165,3 +168,42 @@ All unit tests integrate a `UnitTest` base class that abstracts (1) root setup, 
 >```
 
 ## 3. How do I format an integration test case?
+
+Below is an example of an integration test case for a fake service that actually calls a function and asserts on the input:
+
+> ```js
+> 'use strict';
+>
+> const chai = require('chai');
+> chai.should();
+> 
+> const FakeService = require('../../../services/fakeService');
+> const IntegrationTest = require('../integrationTest');
+> 
+> describe('[INTEGRATION] fakeService', function() {
+>   before(function() {
+>     IntegrationTest.Setup();
+>   });
+> 
+>   describe('#funcName()', function() {
+>     it('should do something', function() {
+>       // Setup
+>       IntegrationTest.SetJsonConfig({
+>         application: {}
+>       });
+>       const fake = new FakeService(IntegrationTest.Root);
+>
+>       // Execute
+>       var result = fake.verifyApplication(); // Verifies application is not null
+>       
+>       // Assert
+>       result.should.not.be.null;
+>       result.should.deep.equal({});
+>     });
+>   });
+> });
+> ```
+
+## [IntegrationTest](https://github.com/itsmistad/Mirai/blob/develop/src/test/integration/integrationTest.js)
+
+All integration tests integrate an `IntegrationTest` base class that abstracts (1) root setup, (2) JSON configuration, and (3) log toggling. This is essentially the same as the `UnitTest` class, however, this class will attach real instances of the `S3Persister`, `MongoDbPersister`, and `ConfigService` (although ConfigService's JSON configuration can be manipulated).
