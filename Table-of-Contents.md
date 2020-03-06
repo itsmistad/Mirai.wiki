@@ -16,18 +16,16 @@ If you have a **bug-related issue**, please create a new issue in the [issue tra
 
 #### 5. [How do I create a new page (view + controller + stylesheet + client-side JS)?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#5-how-do-i-create-a-new-page-view--controller--stylesheet--client-side-js)
 
-#### 6. How do I modify the base layout of every page?
+#### 6. [How do I format my scss/css?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#6-how-do-i-format-my-scsscss)
 
-#### 7. How do I customize the base theme of an element/container?
+#### 7. [How do I manipulate an element/container using Mirai's shared classes?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#7-how-do-i-manipulate-an-elementcontainer-using-mirais-shared-classes)
 
-#### 8. How do I manipulate an element/container using Mirai's shared classes?
+#### 8. [How do I create/use partials?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#8-how-do-i-createuse-partials)
 
-#### 9. How do I use partials?
+#### 9. [How do I create/use shared stylesheet variables?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#9-how-do-i-createuse-shared-stylesheet-variables)
 
-#### 10. How do I create/use shared stylesheet variables?
+#### 10. [How do I use the shared device breakpoints?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#10-how-do-i-use-the-shared-device-breakpoints)
 
-#### 11. How do I use the shared device breakpoints?
+#### 11. [How do I use Mirai's client-side JS functions?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#11-how-do-i-use-mirais-client-side-js-functions)
 
-#### 12. How do I create a migration script?
-
-#### 13. How do I use Mirai's client-side JS functions?
+#### 12. [How do I create a migration script?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#12-how-do-i-create-a-migration-script)
