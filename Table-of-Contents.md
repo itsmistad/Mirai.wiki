@@ -10,9 +10,9 @@ If you have a **bug-related issue**, please create a new issue in the [issue tra
 
 #### 2. [How do I create a service?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#2-how-do-i-create-a-service)
 
-#### 3. How do I format a unit test case?
+#### 3. [How do I format a unit test case?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#3-how-do-i-format-a-unit-test-case)
 
-#### 4. How do I format an integration test case?
+#### 4. [How do I format an integration test case?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#4-how-do-i-format-an-integration-test-case)
 
 #### 5. How do I create a new page (view + controller + stylesheet + client-side JS)?
 
