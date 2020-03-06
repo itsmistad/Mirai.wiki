@@ -217,7 +217,7 @@ This section is split into the 4 parts stated above.
 3. In `src/assets/scss/`, follow the same directory naming for steps 1 and 3 to add `<name>.scss`.
 4. In `src/assets/js/`, follow the same directory naming to add `<name>.js`.
 5. Add the following section to the bottom of your "view" file, replacing `path/name` as needed:
-> ```hjs
+> ```html
 > {{#yield-styles}}
 >     <link rel='stylesheet' href='/css/path/name.css' />
 > {{/yield-styles}}
