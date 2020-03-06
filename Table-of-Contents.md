@@ -14,7 +14,7 @@ If you have a **bug-related issue**, please create a new issue in the [issue tra
 
 #### 4. [How do I format an integration test case?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#4-how-do-i-format-an-integration-test-case)
 
-#### 5. How do I create a new page (view + controller + stylesheet + client-side JS)?
+#### 5. [How do I create a new page (view + controller + stylesheet + client-side JS)?](https://github.com/itsmistad/Mirai/wiki/%E2%94%97-Concepts#5-how-do-i-create-a-new-page-view--controller--stylesheet--client-side-js)
 
 #### 6. How do I modify the base layout of every page?
 
