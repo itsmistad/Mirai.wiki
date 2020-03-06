@@ -391,7 +391,7 @@ Because `theme.js` and `util.js` are imported at the layout level, all of Mirai'
 > 6. Replace the description within the migration to something more meaningful.
 > 7. Add code to your `up(m)` and `down(m)` functions.
 
-The `up(m)` and `down(m)` functions are provided an argument `m` -- this is the migrator instance. Use this argument, you can access the following properties and functions:
+The `up(m)` and `down(m)` functions are provided an argument `m` -- this is the migrator instance. Using this argument, you can access the following properties and functions:
 > 1. `m.log` - LogService
 > 1. `m.env` - EnvironmentService
 > 1. `m.get()` - MongoDbPersister.get()
