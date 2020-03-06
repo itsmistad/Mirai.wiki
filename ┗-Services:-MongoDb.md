@@ -63,6 +63,54 @@ A persister service for handling all MongoDB-related transactions.
 >});
 >```
 
+### `update(collection, query, data, upsert)`
+
+**Description**
+
+> Updates the `data` of the object with the specified `query` data in the specified `collection`. `upsert` is a boolean flag that (when true) will cause the operation to insert the object if it doesn't exist.
+
+> Returns a Promise. Resolution contains the number of objects modified. Rejection contains the error message.
+
+**Example**
+
+>```js
+>const query = {
+>   name: 'John Doe'
+>};
+>const obj = {
+>   name: 'John Doe 2.0'
+>};
+>this.root.mongo.update('users', query, obj, false).then(res => {
+>   this.root.log.debug(`Updated the data for query "${JSON.stringify(query)}" and got "${JSON.stringify(res)"`));
+>}).catch(err => {
+>   this.root.log.error(err);
+>});
+>```
+
+### `updateMany(collection, query, data, upsert)`
+
+**Description**
+
+> Updates the `data` of the objects with the specified `query` data in the specified `collection`. `upsert` is a boolean flag that (when true) will cause the operation to insert the object if it doesn't exist.
+
+> Returns a Promise. Resolution contains the number of objects modified. Rejection contains the error message.
+
+**Example**
+
+>```js
+>const query = {
+>   name: 'John Doe'
+>};
+>const obj = {
+>   name: 'John Doe 2.0'
+>};
+>this.root.mongo.update('users', query, obj, false).then(res => {
+>   this.root.log.debug(`Updated the data for query "${JSON.stringify(query)}" and got "${JSON.stringify(res)"`));
+>}).catch(err => {
+>   this.root.log.error(err);
+>});
+>```
+
 ### `replace(collection, id, data, upsert)`
 
 **Description**
