@@ -216,11 +216,13 @@ This section is split into the 4 parts stated above.
 2. (Create a "controller" for the page)[https://github.com/itsmistad/Mirai/tree/develop/src/controllers/].
 3. In `src/assets/scss/`, follow the same directory naming for steps 1 and 3 to add `<name>.scss`.
 4. In `src/assets/js/`, follow the same directory naming to add `<name>.js`.
-5. Add the following section to the bottom of your "view" file, replacing `<path>/<name>` as needed:
+5. Add the following section to the bottom of your "view" file, replacing `path/name` as needed:
+> ```hjs
 > {{#yield-styles}}
->     <link rel='stylesheet' href='/css/<path>/<name>.css' />
+>     <link rel='stylesheet' href='/css/path/name.css' />
 > {{/yield-styles}}
 >  
 > {{#yield-scripts}}
->     <script type="text/javascript" src="/js/<path>/<name>.js"></script>
+>     <script type="text/javascript" src="/js/path/name.js"></script>
 > {{/yield-scripts}}
+> ```
