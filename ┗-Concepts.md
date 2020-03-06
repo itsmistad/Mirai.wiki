@@ -246,3 +246,24 @@ Use any of the shared classes found [here ](https://github.com/itsmistad/Mirai/b
 ## 8. How do I create/use partials?
 
 Read the README at the bottom of [this page](https://github.com/itsmistad/Mirai/tree/develop/src/views/shared).
+
+## 9. How do I create/use shared stylesheet variables?
+
+Checkout [this file](https://github.com/itsmistad/Mirai/blob/develop/src/assets/scss/shared/vars.scss) for a list of Sass variables and [this file](https://github.com/itsmistad/Mirai/blob/develop/src/assets/scss/shared/util.scss) for a list of Sass functions and mix-ins. 
+
+You can use variables by first importing the file and then referencing the variable:
+> 1. `@import "shared/vars";`
+> 2. `background-color: $color_background;`
+
+For functions, it's fairly similar:
+> 1. `@import "shared/util";`
+> 2. `font-size: em(14px);`
+
+You can use mix-ins like so:
+> ```scss
+> @include for-phone-only {
+>     #home__example {
+>         background-color: white;
+>     }
+> }
+> ```
