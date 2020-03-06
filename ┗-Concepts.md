@@ -207,3 +207,20 @@ Below is an example of an integration test case for a fake service that actually
 ## [IntegrationTest](https://github.com/itsmistad/Mirai/blob/develop/src/test/integration/integrationTest.js)
 
 All integration tests integrate an `IntegrationTest` base class that abstracts (1) root setup, (2) JSON configuration, and (3) log toggling. This is essentially the same as the `UnitTest` class, however, this class will attach real instances of the `S3Persister`, `MongoDbPersister`, and `ConfigService` (although ConfigService's JSON configuration can be manipulated).
+
+## 5. How do I create a new page (view + controller + stylesheet + client-side JS)?
+
+This section is split into the 4 parts stated above.
+
+1. (Create a "view" for the page)[https://github.com/itsmistad/Mirai/tree/develop/src/views/].
+2. (Create a "controller" for the page)[https://github.com/itsmistad/Mirai/tree/develop/src/controllers/].
+3. In `src/assets/scss/`, follow the same directory naming for steps 1 and 3 to add `<name>.scss`.
+4. In `src/assets/js/`, follow the same directory naming to add `<name>.js`.
+5. Add the following section to the bottom of your "view" file, replacing `<path>/<name>` as needed:
+> {{#yield-styles}}
+>     <link rel='stylesheet' href='/css/<path>/<name>.css' />
+> {{/yield-styles}}
+>  
+> {{#yield-scripts}}
+>     <script type="text/javascript" src="/js/<path>/<name>.js"></script>
+> {{/yield-scripts}}
