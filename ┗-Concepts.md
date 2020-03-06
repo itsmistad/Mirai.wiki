@@ -242,3 +242,7 @@ There are only two rules:
 ## 7. How do I manipulate an element/container using Mirai's shared classes?
 
 Use any of the shared classes found [here ](https://github.com/itsmistad/Mirai/blob/develop/src/assets/scss/shared/theme.scss) (search for "Shared Classes") by adding them to your element's/container's `class=""` attribute in the "view" file.
+
+## 8. How do I create/use partials?
+
+Read the README at the bottom of [this page](https://github.com/itsmistad/Mirai/tree/develop/src/views/shared).
