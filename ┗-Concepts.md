@@ -380,3 +380,26 @@ Because `theme.js` and `util.js` are imported at the layout level, all of Mirai'
 **Description**
 
 > An object containing all of the classes defined in the `theme.scss`.
+
+## 12. How do I create a migration script?
+
+> 1. Navigate to `src/migrations/scripts/`.
+> 2. Copy and paste `~epoch-id.js`.
+> 3. Replace `epoch` with the [current epoch time](https://www.epochconverter.com/).
+> 4. Replace `id` with the story number from your task on Trello.
+> 5. Remove line 1 from within the migration.
+> 6. Replace the description within the migration to something more meaningful.
+> 7. Add code to your `up(m)` and `down(m)` functions.
+
+The `up(m)` and `down(m)` functions are provided an argument `m` -- this is the migrator instance. Use this argument, you can access the following properties and functions:
+> 1. `m.log` - LogService
+> 1. `m.env` - EnvironmentService
+> 1. `m.get()` - MongoDbPersister.get()
+> 1. `m.save()` - MongoDbPersister.save()
+> 1. `m.update()` - MongoDbPersister.update()
+> 1. `m.updateMany()` - MongoDbPersister.updateMany()
+> 1. `m.replace()` - MongoDbPersister.replace()
+> 1. `m.find()` - MongoDbPersister.find()
+> 1. `m.findMany()` - MongoDbPersister.findMany()
+> 1. `m.delete()` - MongoDbPersister.delete()
+> 1. `m.deleteMany()` - MongoDbPersister.deleteMany()
