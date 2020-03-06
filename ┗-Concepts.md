@@ -267,3 +267,20 @@ You can use mix-ins like so:
 >     }
 > }
 > ```
+
+## 10. How do I use the shared device breakpoints?
+
+First, read the example above on how to use mix-ins.
+Next, here's a list of valid breakpoint mix-ins in `util.scss`:
+> 1. `for-custom-down($custom)`
+> 2. `for-custom-up($custom)`
+> 3. `for-phone-only`
+> 4. `for-small-tablet-up`
+> 5. `for-small-tablet-down`
+> 6. `for-large-tablet-up`
+> 7. `for-large-tablet-down`
+> 8. `for-laptop-up`
+> 9. `for-laptop-down`
+> 10. `for-desktop-up`
+> 11. `for-desktop-down`
+> 12. `for-ultrawide-only`
