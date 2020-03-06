@@ -167,7 +167,7 @@ All unit tests integrate a `UnitTest` base class that abstracts (1) root setup, 
 > });
 >```
 
-## 3. How do I format an integration test case?
+## 4. How do I format an integration test case?
 
 Below is an example of an integration test case for a fake service that actually calls a function and asserts on the input:
 
