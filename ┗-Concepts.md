@@ -210,8 +210,6 @@ All integration tests integrate an `IntegrationTest` base class that abstracts (
 
 ## 5. How do I create a new page (view + controller + stylesheet + client-side JS)?
 
-This section is split into the 4 parts stated above.
-
 1. [Create a "view" for the page](https://github.com/itsmistad/Mirai/tree/develop/src/views/).
 2. [Create a "controller" for the page](https://github.com/itsmistad/Mirai/tree/develop/src/controllers/).
 3. In `src/assets/scss/`, follow the same directory naming for steps 1 and 3 to add `<name>.scss`.
