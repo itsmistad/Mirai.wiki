@@ -243,7 +243,7 @@ Use any of the shared classes found [here ](https://github.com/itsmistad/Mirai/b
 
 ## 8. How do I create/use partials?
 
-Read the README at the bottom of [this page](https://github.com/itsmistad/Mirai/tree/develop/src/views/shared).
+Read [this](https://github.com/itsmistad/Mirai/tree/develop/src/views#creating-and-using-a-partial).
 
 ## 9. How do I create/use shared stylesheet variables?
 
