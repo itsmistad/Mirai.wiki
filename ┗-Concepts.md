@@ -212,8 +212,8 @@ All integration tests integrate an `IntegrationTest` base class that abstracts (
 
 This section is split into the 4 parts stated above.
 
-1. (Create a "view" for the page)[https://github.com/itsmistad/Mirai/tree/develop/src/views/].
-2. (Create a "controller" for the page)[https://github.com/itsmistad/Mirai/tree/develop/src/controllers/].
+1. [Create a "view" for the page](https://github.com/itsmistad/Mirai/tree/develop/src/views/).
+2. [Create a "controller" for the page](https://github.com/itsmistad/Mirai/tree/develop/src/controllers/).
 3. In `src/assets/scss/`, follow the same directory naming for steps 1 and 3 to add `<name>.scss`.
 4. In `src/assets/js/`, follow the same directory naming to add `<name>.js`.
 5. Add the following section to the bottom of your "view" file, replacing `path/name` as needed:
@@ -238,3 +238,7 @@ There are only two rules:
 > .pagename__class-as-well {
 > }
 > ```
+
+## 7. How do I manipulate an element/container using Mirai's shared classes?
+
+Use any of the shared classes found [here ](https://github.com/itsmistad/Mirai/blob/develop/src/assets/scss/shared/theme.scss) (search for "Shared Classes") by adding them to your element's/container's `class=""` attribute in the "view" file.
