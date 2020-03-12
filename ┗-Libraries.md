@@ -10,21 +10,35 @@ Below is a list of libraries created for Mirai that are also extractable and usa
 ### `on(event, func)`
 
 **Description**
-> ...
+> Defines an expected event for the client's socket.io connection. Any incoming event by the given "event" name will have the event's payload directed to the function "func'. This function will also establish a socket.io connection to the server automatically.
 
 **Example**
 
 > ```js
+> network.on('SayHelloWorld', data => {
+>     console.log('Hello world! Data: ' + JSON.stringify(data));
+> }).on('DoSomething', data => {
+>     // Do something?
+> }).on(...)...; 
 > ```
 
 ### `send(event, json, func)`
 
 **Description**
-> ...
+> Sends an event with a JSON payload to the client's socket connection with the server. 
 
 **Example**
 
 > ```js
+> network.send('SayHelloWorld', {
+>     message: 'Hello from the client!'
+> }, () => {
+>     console.log('SayHelloWorld sent successfully!');
+> }).send('SayHelloWorld' {
+>     message: 'Hello from the client - again!' 
+> }), () => {
+>     console.log('Sent SayHelloWorld again');
+> }).send(...)...;
 > ```
 
 ### `post(route, json, func)`
