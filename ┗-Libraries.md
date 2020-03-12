@@ -170,4 +170,47 @@ The following options are properties you should add to a button object when spec
 
 ## [`contextly.js`](https://github.com/itsmistad/Mirai/blob/develop/src/assets/js/dependencies/contextly.js)
 
-`contextly.js` is a handler for custom theme context menus that allows developers to replace the default right-click menu of any element.
+`contextly.js` is a handler for custom theme context menus that allows developers to replace the default right-click menu of any element by calling an extension of a JQueryized element or invoking `contextly.init`.
+
+### `$(___).contextly(options)`
+#### `$(___).contextly(options, menuSettings)`
+#### `$(___).contextly(containerSelector, options, menuSettings)`
+
+**Description**
+> Initializes a contextly menu for the specified jQueryized element using the specified `options`. Both `menuSettings` and `containerSelector`, the selector used to find the element the menu should be added to, are optional.
+
+Here are the things you can specify in `options`:
+
+> `icon` - the CSS class AND filename for the [`lottie`](https://airbnb.io/lottie/#/) JSON file.
+
+> `animateIcon` - toggles whether the `lottie` icon is animated when hovered over. _Default: true_
+
+> `segment` - the initial and final frames (in an array) the icon should loop between when hovered and unhovered. _Default: [0, 14]_
+
+> `text` - the text next to the icon.
+
+> `tooltip` - the tooltip text that appears when the user hovers over this option.
+
+> `action` - the function that is invoked when the user clicks on this option.
+
+Here are the things you can specify in `menuSettings`:
+
+> `minHeight` - the minimum expected height of the context menu. This is used for expansion calculations to ensure the menu doesn't expand outside the browser view. `contextly` _will_ attempt to do this on-the-fly, but specifying a height looks prettier and smoother.
+
+> `minWidth` - the minimum expected width of the context menu. Just like `minHeight`, this is only used for expansion calculations.
+
+**Example**
+
+> ```js
+> $('dashboard__full-view').contextly([{
+>     icon: 'document',
+>     text: 'Create a new card',
+> }]);
+> ```
+
+### `contextly.init(selector, options)`
+#### `contextly.init(selector, options, menuSettings)`
+#### `contextly.init(selector, containerSelector, options, menuSettings)`
+
+**Description**
+> The same as `$(___).contextly(...)`.
