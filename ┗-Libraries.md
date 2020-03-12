@@ -101,15 +101,18 @@ Below is a list of libraries created for Mirai that are also extractable and usa
 > Creates an on-screen notification using the provided `options`, invoking the `callback` once the notification appears.
 
 Here are the things you can specify in `options`:
+
 > *Usually changed*
-> *Usually _not_ change*
-> `targetSelector` - the element to add the notification element to. _Default: "body"_
-> `targetMethod` - the method of adding the system should use. _Default: "append" - Options: "prepend" "append" "before" "after"_
-> `class` - the list of CSS classes added to the element on creation. _Default: "notify-popup"_
 > `header` - the header text.
 > `subheader` - the subheader text.
 > `body` - the body text.
 > `closeButton` - toggles the close button (x in the corner). _Default: true_
+> `queue` - toggles whether the notification will appear in the bottom-right corner of the screen or in the center. _Default: false_
+> `buttons` - the array of buttons that will appear on the notification. _Default: "OK" button that closes the notification_
+> *Usually _not_ changed*
+> `targetSelector` - the element to add the notification element to. _Default: "body"_
+> `targetMethod` - the method of adding the system should use. _Default: "append" - Options: "prepend" "append" "before" "after"_
+> `class` - the list of CSS classes added to the element on creation. _Default: "notify-popup"_
 > `timeout` - the duration the notification will stay on the screen before automatically disappearing. 0 = disabled. _Default: 0_
 > `fadeOutDuration` - the duration the notification will fade out for while closing. _Default: 400_
 > `fadeInDuration` - the duration the notification will fade in for while opening. _Default: 800_
@@ -117,10 +120,8 @@ Here are the things you can specify in `options`:
 > `overlayLayer` - the z-index layer the notification's background overlay will be created on. _Default: 1999_
 > `onStartClose` - the function that is invoked when the notification starts closing.
 > `onClose` - the function that is invoked when the notification finishes closing.
-> `queue` - toggles whether the notification will appear in the bottom-right corner of the screen or in the center. _Default: false_
 > `maxInQueue` - the maximum number of notifications that will appear in the bottom-right corner before queueing the rest. _Default: 4_
 > `sound` - the sound name the notification will search for and play when opened. _Default: "default"_
-> `buttons` - the array of buttons that will appear on the notification. _Default: "OK" button that closes the notification_
 
 #### `buttons`
 
