@@ -25,19 +25,15 @@ Below is a list of libraries created for Mirai that are also extractable and usa
 ### `send(event, json, func)`
 
 **Description**
-> Sends an event with a JSON payload to the client's socket connection with the server. 
+> Sends an event with a JSON payload to the client's socket connection with the server. The func parameter is an optional callback you may provide.
 
 **Example**
 
 > ```js
 > network.send('SayHelloWorld', {
 >     message: 'Hello from the client!'
-> }, () => {
->     console.log('SayHelloWorld sent successfully!');
 > }).send('SayHelloWorld' {
 >     message: 'Hello from the client - again!' 
-> }), () => {
->     console.log('Sent SayHelloWorld again');
 > }).send(...)...;
 > ```
 
