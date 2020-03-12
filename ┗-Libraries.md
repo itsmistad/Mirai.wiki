@@ -147,8 +147,11 @@ Here are the things you can specify in `options`:
 The following options are properties you should add to a button object when specifying the `buttons` array of `notify.me`:
 
 > `text` - the text that will appear on the button.
+
 > `class` - the CSS classes that will be added to the button element.
+
 > `action` - the function that is invoked when the button is pressed.
+
 > `close` - toggles whether the notification is closed when the button is pressed.
 
 **Example**
